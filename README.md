@@ -16,7 +16,7 @@ Built using a **Retrieval-Augmented Generation (RAG)** architecture to ensure an
 
 ## Demo
 
-![App Screenshot](screenshots/app_demo.png)
+![App Screenshot](app_demo.png)
 
 ---
 
